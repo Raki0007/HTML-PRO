@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Verdant — an organic plant nursery with thoughtful plant care guidance.">
+  <title>Verdant | Organic Plant Nursery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">✦ Free delivery on eligible orders over ₹999 <span>•</span> 100% organic gardening essentials</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Verdant home"><span class="brand-mark">❧</span><span><b>Verdant</b><small>ORGANIC PLANT NURSERY</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="#home" data-route="home">Home</a>
+      <a href="#shop" data-route="shop">Shop Plants</a>
+      <a href="#categories" data-route="categories">Categories</a>
+      <a href="#care" data-route="care">Plant Care</a>
+      <a href="#recommender" data-route="recommender">Recommender</a>
+      <a href="#about" data-route="about">About</a>
+      <a href="#contact" data-route="contact">Contact</a>
+      <a href="#account" data-route="account">Login / Sign Up</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <a class="icon-btn" href="#wishlist" aria-label="Wishlist">♡ <span id="wishCount" class="count">0</span></a>
+      <a class="icon-btn" href="#cart" aria-label="Cart">🛒 <span id="cartCount" class="count">0</span></a>
+    </div>
+  </header>
+  <div class="search-strip hidden" id="searchStrip"><input id="globalSearch" type="search" placeholder="Search plants, herbs and gardening essentials..."><button id="searchGo" class="btn btn-dark">Search</button></div>
+  <main id="app" tabindex="-="-1"></main>
+  <footer class="footer">
+    <div class="footer-main">
+      <div><a class="brand brand-light" href="#home"><span class="brand-mark">❧</span><span><b>Verdant</b><small>ORGANIC PLANT NURSERY</small></span></a><p class="tagline">Grow Naturally. Live Beautifully.</p><p>Thoughtful plants and organic gardening essentials with care guidance that helps you grow with confidence.</p></div>
+      <div><h4>EXPLORE</h4><a href="#shop">Shop plants</a><a href="#categories">Plant categories</a><a href="#recommender">Plant recommender</a><a href="#about">About us</a></div>
+      <div><h4>CARE & SUPPORT</h4><a href="#care">Plant care centre</a><a href="#care">Care guides</a><a href="#contact">Contact us</a><a href="#wishlist">Wishlist</a></div>
+      <div><h4>STAY IN THE LOOP</h4><p>Seasonal tips, new arrivals and a little more green.</p><form id="footerNewsletter" class="footer-form"><input type="email" placeholder="Your email address" required><button aria-label="Subscribe">→</button></form></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Verdant Organic Plant Nursery. Student demonstration project.</span><span><a href="#privacy">Privacy</a> · <a href="#terms">Terms</a></span></div>
+  </footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
