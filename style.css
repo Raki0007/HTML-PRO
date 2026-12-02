@@ -1,52 +1,39 @@
-/* Verdant website styles
-   Beginner-friendly version: rules are spaced out and grouped for easy reading.
-   The original colours, sizes, spacing, layout and responsive settings are unchanged.
-*/
+/*
 
-/* Verdant — styles are kept separate from HTML and JavaScript */
-/* =====================================================
-GLOBAL FOUNDATION AND BASE STYLES
 
 This section controls the website-wide colour variables, box sizing,
 page background, default typography, links and basic form/button behaviour.
 Changing these values can affect the overall colour theme, spacing,
 font appearance and default behaviour across the entire website.
 ===================================================== */
-:root {
-  --green:#173f31;
-  --green2:#286b50;
-  --mint:#eaf3ec;
-  --cream:#f4f0e4;
-  --paper:#fbfaf7;
-  --ink:#263a32;
-  --muted:#78817a;
-  --gold:#dfa45d;
-  --line:#e5e8e2;
-  --white:#fff;
-  --shadow:0 16px 40px rgba(25,55,41,.08)
-}
-* {
-  box-sizing:border-box
-}
-html {
-  scroll-behavior:smooth
-}
-body {
-  margin:0;
-  background:var(--paper);
-  color:var(--ink);
-  font-family:"DM Sans",sans-serif
-}
-a {
-  color:inherit;
-  text-decoration:none
-}
-button,input,select,textarea {
-  font:inherit
-}
-button {
-  cursor:pointer
-}
+:root{
+--green:#173f31;
+--green2:#286b50;
+--mint:#eaf3ec;
+--cream:#f4f0e4;
+--paper:#fbfaf7;
+--ink:#263a32;
+--muted:#78817a;
+--gold:#dfa45d;
+--line:#e5e8e2;
+--white:#fff;
+--shadow:0 16px 40px rgba(25,55,41,.08)}
+*{
+box-sizing:border-box}
+html{
+scroll-behavior:smooth}
+body{
+margin:0;
+background:var(--paper);
+color:var(--ink);
+font-family:"DM Sans",sans-serif}
+a{
+color:inherit;
+text-decoration:none}
+button,input,select,textarea{
+font:inherit}
+button{
+cursor:pointer}
 /* =====================================================
 ANNOUNCEMENT BAR SECTION
 
@@ -54,20 +41,17 @@ This section controls the narrow message strip displayed above the
 main header, including its background, text alignment, font size and
 the spacing and colour of the separator. Changes affect the visibility
 and appearance of the promotional message at the top of every page.
-===================================================== */
-.announcement {
-  height:34px;
-  background:var(--green);
-  color:#e9f2eb;
-  text-align:center;
-  font-size:12px;
-  letter-spacing:.03em;
-  padding:9px
-}
-.announcement span {
-  padding:0 18px;
-  color:#91c4a6
-}
+===================================================== */ .announcement{
+height:34px;
+background:var(--green);
+color:#e9f2eb;
+text-align:center;
+font-size:12px;
+letter-spacing:.03em;
+padding:9px}
+.announcement span{
+padding:0 18px;
+color:#91c4a6}
 /* =====================================================
 HEADER, BRAND AND NAVIGATION SECTION
 
@@ -76,99 +60,85 @@ text, navigation links, active-link styling, search/wishlist/cart icons,
 item-count badges and the mobile menu toggle. Changes can alter the
 header height, alignment, navigation spacing, brand appearance and
 how users access the site's main pages and shopping actions.
-===================================================== */
-.site-header {
-  height:82px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  padding:0 max(calc((100% - 1160px)/2),5%);
-  background:rgba(251,250,247,.96);
-  position:sticky;
-  top:0;
-  z-index:20;
-  border-bottom:1px solid var(--line);
-  gap:25px
-}
-.brand {
-  display:flex;
-  align-items:center;
-  gap:11px;
-  min-width:220px;
-  color:var(--green)
-}
-.brand-mark {
-  width:42px;
-  height:42px;
-  background:var(--green);
-  color:#b9dec8;
-  border-radius:13px;
-  display:grid;
-  place-items:center;
-  font-size:26px
-}
-.brand b {
-  font:700 22px "Playfair Display",serif;
-  display:block
-}
-.brand small {
-  font-size:9px;
-  letter-spacing:.16em;
-  color:#7d8981;
-  font-weight:700
-}
-.site-header nav {
-  display:flex;
-  align-items:center;
-  gap:22px;
-  font-size:13px;
-  font-weight:600
-}
-.site-header nav a {
-  padding:10px 0;
-  white-space:nowrap
-}
-.site-header nav a.active {
-  color:var(--green2);
-  border-bottom:2px solid var(--green2)
-}
-.site-header nav .nav-pill {
-  padding:11px 15px;
-  border:1px solid #d5e5d9;
-  border-radius:30px;
-  background:#f0f7f1;
-  color:var(--green2)
-}
-.header-actions {
-  display:flex;
-  gap:14px;
-  align-items:center
-}
-.icon-btn {
-  border:0;
-  background:transparent;
-  color:var(--green);
-  font-size:22px;
-  position:relative;
-  padding:5px
-}
-.count {
-  font-size:10px;
-  background:var(--gold);
-  color:#302a20;
-  border-radius:20px;
-  padding:2px 5px;
-  position:absolute;
-  top:-4px;
-  right:-8px
-}
-.menu-toggle {
-  display:none;
-  background:none;
-  border:0;
-  font-size:23px;
-  color:var(--green)
-}
+===================================================== */ .site-header{
+height:82px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:0 max(calc((100% - 1160px)/2),5%);
+background:rgba(251,250,247,.96);
+position:sticky;
+top:0;
+z-index:20;
+border-bottom:1px solid var(--line);
+gap:25px}
+.brand{
+display:flex;
+align-items:center;
+gap:11px;
+min-width:220px;
+color:var(--green)}
+.brand-mark{
+width:42px;
+height:42px;
+background:var(--green);
+color:#b9dec8;
+border-radius:13px;
+display:grid;
+place-items:center;
+font-size:26px}
+.brand b{
+font:700 22px "Playfair Display",serif;
+display:block}
+.brand small{
+font-size:9px;
+letter-spacing:.16em;
+color:#7d8981;
+font-weight:700}
+.site-header nav{
+display:flex;
+align-items:center;
+gap:22px;
+font-size:13px;
+font-weight:600}
+.site-header nav a{
+padding:10px 0;
+white-space:nowrap}
+.site-header nav a.active{
+color:var(--green2);
+border-bottom:2px solid var(--green2)}
+.site-header nav .nav-pill{
+padding:11px 15px;
+border:1px solid #d5e5d9;
+border-radius:30px;
+background:#f0f7f1;
+color:var(--green2)}
+.header-actions{
+display:flex;
+gap:14px;
+align-items:center}
+.icon-btn{
+border:0;
+background:transparent;
+color:var(--green);
+font-size:22px;
+position:relative;
+padding:5px}
+.count{
+font-size:10px;
+background:var(--gold);
+color:#302a20;
+border-radius:20px;
+padding:2px 5px;
+position:absolute;
+top:-4px;
+right:-8px}
+.menu-toggle{
+display:none;
+background:none;
+border:0;
+font-size:23px;
+color:var(--green)}
 /* =====================================================
 GLOBAL SEARCH STRIP SECTION
 
@@ -176,19 +146,15 @@ This section controls the expandable search bar below the header,
 including the search input, button-row layout and the shared hidden
 utility class. Changes can affect the search strip's spacing, width
 and how hidden interface elements are displayed.
-===================================================== */
-.search-strip {
-  display:flex;
-  gap:10px;
-  padding:14px max(calc((100% - 1160px)/2),5%);
-  background:#eef4ed
-}
-.search-strip input {
-  flex:1
-}
-.hidden {
-  display:none!important
-}
+===================================================== */ .search-strip{
+display:flex;
+gap:10px;
+padding:14px max(calc((100% - 1160px)/2),5%);
+background:#eef4ed}
+.search-strip input{
+flex:1}
+.hidden{
+display:none!important}
 /* =====================================================
 FORM CONTROLS AND BUTTON STYLES SECTION
 
@@ -197,51 +163,42 @@ text areas and reusable buttons throughout the website. It includes
 focus feedback, button shapes, hover movement and dark, gold, outline
 and white button variants. Changes can affect form usability, control
 sizes, button colours, borders and interaction feedback site-wide.
-===================================================== */
-input,select,textarea {
-  border:1px solid #dce2dc;
-  border-radius:12px;
-  padding:13px 15px;
-  background:white;
-  color:var(--ink);
-  outline:none
-}
-input:focus,select:focus,textarea:focus {
-  border-color:#6d9d7f;
-  box-shadow:0 0 0 3px #dceee1
-}
-.btn {
-  border:0;
-  border-radius:30px;
-  padding:13px 20px;
-  font-weight:700;
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:9px;
-  transition:.2s
-}
-.btn:hover {
-  transform:translateY(-2px)
-}
-.btn-dark {
-  background:var(--green);
-  color:white
-}
-.btn-gold {
-  background:var(--gold);
-  color:#30291f
-}
-.btn-outline {
-  border:1px solid #d4ddd5;
-  background:transparent;
-  color:var(--green)
-}
-.btn-white {
-  background:#fff;
-  color:var(--green);
-  border:1px solid var(--line)
-}
+===================================================== */ input,select,textarea{
+border:1px solid #dce2dc;
+border-radius:12px;
+padding:13px 15px;
+background:white;
+color:var(--ink);
+outline:none}
+input:focus,select:focus,textarea:focus{
+border-color:#6d9d7f;
+box-shadow:0 0 0 3px #dceee1}
+.btn{
+border:0;
+border-radius:30px;
+padding:13px 20px;
+font-weight:700;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:9px;
+transition:.2s}
+.btn:hover{
+transform:translateY(-2px)}
+.btn-dark{
+background:var(--green);
+color:white}
+.btn-gold{
+background:var(--gold);
+color:#30291f}
+.btn-outline{
+border:1px solid #d4ddd5;
+background:transparent;
+color:var(--green)}
+.btn-white{
+background:#fff;
+color:var(--green);
+border:1px solid var(--line)}
 /* =====================================================
 SHARED PAGE LAYOUT AND TYPOGRAPHY SECTION
 
@@ -251,59 +208,46 @@ headings, lead paragraphs and muted supporting text. These styles are
 used across the home page and the site's other routed pages. Changes
 can affect content width, vertical spacing, text hierarchy and the
 overall reading experience throughout the website.
-===================================================== */
-.page {
-  min-height:55vh
-}
-.container {
-  width:min(1160px,90%);
-  margin:auto
-}
-.eyebrow {
-  font-size:11px;
-  text-transform:uppercase;
-  letter-spacing:.17em;
-  color:var(--green2);
-  font-weight:700
-}
-.section {
-  padding:76px 0
-}
-.section.cream {
-  background:var(--cream)
-}
-h1,h2,h3,h4,p {
-  margin-top:0
-}
-h1,h2,.serif {
-  font-family:"Playfair Display",serif;
-  color:var(--green)
-}
-h1 {
-  font-size:clamp(42px,5vw,68px);
-  line-height:1.06;
-  margin:15px 0 20px
-}
-h2 {
-  font-size:clamp(30px,3.5vw,44px);
-  line-height:1.12;
-  margin:10px 0 13px
-}
-h3 {
-  font:600 21px "Playfair Display",serif;
-  color:var(--green);
-  margin-bottom:8px
-}
-.lead {
-  font-size:17px;
-  line-height:1.8;
-  color:#56645c;
-  max-width:620px
-}
-.muted {
-  color:var(--muted);
-  line-height:1.7
-}
+===================================================== */ .page{
+min-height:55vh}
+.container{
+width:min(1160px,90%);
+margin:auto}
+.eyebrow{
+font-size:11px;
+text-transform:uppercase;
+letter-spacing:.17em;
+color:var(--green2);
+font-weight:700}
+.section{
+padding:76px 0}
+.section.cream{
+background:var(--cream)}
+h1,h2,h3,h4,p{
+margin-top:0}
+h1,h2,.serif{
+font-family:"Playfair Display",serif;
+color:var(--green)}
+h1{
+font-size:clamp(42px,5vw,68px);
+line-height:1.06;
+margin:15px 0 20px}
+h2{
+font-size:clamp(30px,3.5vw,44px);
+line-height:1.12;
+margin:10px 0 13px}
+h3{
+font:600 21px "Playfair Display",serif;
+color:var(--green);
+margin-bottom:8px}
+.lead{
+font-size:17px;
+line-height:1.8;
+color:#56645c;
+max-width:620px}
+.muted{
+color:var(--muted);
+line-height:1.7}
 /* =====================================================
 HOME PAGE HERO SECTION
 
@@ -312,68 +256,57 @@ including its background, two-column layout, large headline, hero
 image, floating care reminder, call-to-action buttons and trust points.
 Changes can affect the first impression, image size and crop, column
 balance, headline emphasis and the prominence of the main actions.
-===================================================== */
-.hero {
-  background:radial-gradient(circle at 80% 20%,#e2f0e4,transparent 32%),linear-gradient(115deg,#faf9f5,#f1f4e9);
-  padding:68px 0 78px
-}
-.hero-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:60px;
-  align-items:center
-}
-.hero h1 em {
-  color:#39795c
-}
-.hero-image {
-  height:500px;
-  border-radius:46% 46% 28px 28px;
-  overflow:hidden;
-  position:relative;
-  box-shadow:var(--shadow)
-}
-.hero-image img {
-  width:100%;
-  height:100%;
-  object-fit:cover
-}
-.floating-note {
-  position:absolute;
-  background:#fff;
-  padding:15px 18px;
-  border-radius:16px;
-  box-shadow:var(--shadow);
-  font-size:12px;
-  right:-8px;
-  top:18%
-}
-.floating-note strong {
-  display:block;
-  color:var(--green);
-  font-size:14px;
-  margin-top:4px
-}
-.hero-buttons {
-  display:flex;
-  gap:12px;
-  flex-wrap:wrap;
-  margin:28px 0
-}
-.trust-row {
-  display:flex;
-  gap:22px;
-  flex-wrap:wrap;
-  border-top:1px solid var(--line);
-  padding-top:22px;
-  font-size:13px;
-  color:#58665d
-}
-.trust-row span:before {
-  content:"✦";
-  color:var(--green2);
-  margin-right:7px
-}
+===================================================== */ .hero{
+background:radial-gradient(circle at 80% 20%,#e2f0e4,transparent 32%),linear-gradient(115deg,#faf9f5,#f1f4e9);
+padding:68px 0 78px}
+.hero-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center}
+.hero h1 em{
+color:#39795c}
+.hero-image{
+height:500px;
+border-radius:46% 46% 28px 28px;
+overflow:hidden;
+position:relative;
+box-shadow:var(--shadow)}
+.hero-image img{
+width:100%;
+height:100%;
+object-fit:cover}
+.floating-note{
+position:absolute;
+background:#fff;
+padding:15px 18px;
+border-radius:16px;
+box-shadow:var(--shadow);
+font-size:12px;
+right:-8px;
+top:18%}
+.floating-note strong{
+display:block;
+color:var(--green);
+font-size:14px;
+margin-top:4px}
+.hero-buttons{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+margin:28px 0}
+.trust-row{
+display:flex;
+gap:22px;
+flex-wrap:wrap;
+border-top:1px solid var(--line);
+padding-top:22px;
+font-size:13px;
+color:#348e53}
+.trust-row span:before{
+content:"✦";
+color:var(--green2);
+margin-right:7px}
 /* =====================================================
 HOME PAGE SECTION HEADINGS AND CONTENT GRIDS
 
@@ -382,29 +315,23 @@ and the reusable one-, two- and three-column grid layouts. These grids
 organise product cards, category cards, feature cards and other content.
 Changes can affect column count, alignment, gaps and the way content
 is arranged across the page.
-===================================================== */
-.section-head {
-  display:flex;
-  justify-content:space-between;
-  align-items:end;
-  margin-bottom:28px;
-  gap:20px
-}
-.section-head p {
-  color:var(--muted);
-  margin:0
-}
-.grid {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:20px
-}
-.grid-3 {
-  grid-template-columns:repeat(3,1fr)
-}
-.grid-2 {
-  grid-template-columns:repeat(2,1fr)
-}
+===================================================== */ .section-head{
+display:flex;
+justify-content:space-between;
+align-items:end;
+margin-bottom:28px;
+gap:20px}
+.section-head p{
+color:var(--muted);
+margin:0}
+.grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px}
+.grid-3{
+grid-template-columns:repeat(3,1fr)}
+.grid-2{
+grid-template-columns:repeat(2,1fr)}
 /* =====================================================
 PRODUCT CARD AND SHOP ITEM SECTION
 
@@ -414,108 +341,89 @@ ratings, descriptions, care-detail chips, prices, discounts, action
 buttons and wishlist hearts. Changes can affect product-card height,
 image presentation, information hierarchy, pricing emphasis and the
 appearance of shopping controls wherever product cards are shown.
-===================================================== */
-.card {
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:22px;
-  overflow:hidden;
-  box-shadow:0 4px 12px rgba(25,55,41,.025);
-  transition:.25s
-}
-.card:hover {
-  transform:translateY(-5px);
-  box-shadow:var(--shadow)
-}
-.product-img {
-  height:230px;
-  position:relative;
-  background:#eef1e9
-}
-.product-img img {
-  width:100%;
-  height:100%;
-  object-fit:cover
-}
-.product-body {
-  padding:17px
-}
-.latin {
-  font-size:11px;
-  color:#879087;
-  font-style:italic
-}
-.product-body h3 {
-  font-size:19px;
-  margin:5px 0
-}
-.rating {
-  font-size:12px;
-  color:#d9954d;
-  margin:7px 0
-}
-.product-desc {
-  font-size:13px;
-  color:var(--muted);
-  line-height:1.5;
-  min-height:39px
-}
-.chips {
-  display:flex;
-  gap:6px;
-  flex-wrap:wrap;
-  margin:10px 0
-}
-.chip {
-  font-size:10px;
-  padding:5px 8px;
-  background:#f5f7f3;
-  border:1px solid #e7ebe5;
-  border-radius:7px
-}
-.price-row {
-  display:flex;
-  align-items:center;
-  gap:9px;
-  margin:12px 0
-}
-.price {
-  font-weight:700;
-  color:var(--green);
-  font-size:19px
-}
-.old-price {
-  font-size:12px;
-  color:#9da59e;
-  text-decoration:line-through
-}
-.discount {
-  font-size:11px;
-  color:#cf873e;
-  font-weight:700
-}
-.product-actions {
-  display:flex;
-  gap:8px
-}
-.product-actions .btn {
-  padding:10px 13px;
-  font-size:12px;
-  flex:1
-}
-.wish {
-  position:absolute;
-  top:13px;
-  right:13px;
-  border:0;
-  background:#fff;
-  border-radius:50%;
-  width:36px;
-  height:36px;
-  font-size:19px;
-  color:var(--green);
-  box-shadow:0 3px 10px #0001
-}
+===================================================== */ .card{
+background:#fff;
+border:1px solid var(--line);
+border-radius:22px;
+overflow:hidden;
+box-shadow:0 4px 12px rgba(25,55,41,.025);
+transition:.25s}
+.card:hover{
+transform:translateY(-5px);
+box-shadow:var(--shadow)}
+.product-img{
+height:230px;
+position:relative;
+background:#eef1e9}
+.product-img img{
+width:100%;
+height:100%;
+object-fit:cover}
+.product-body{
+padding:17px}
+.latin{
+font-size:11px;
+color:#879087;
+font-style:italic}
+.product-body h3{
+font-size:19px;
+margin:5px 0}
+.rating{
+font-size:12px;
+color:#d9954d;
+margin:7px 0}
+.product-desc{
+font-size:13px;
+color:var(--muted);
+line-height:1.5;
+min-height:39px}
+.chips{
+display:flex;
+gap:6px;
+flex-wrap:wrap;
+margin:10px 0}
+.chip{
+font-size:10px;
+padding:5px 8px;
+background:#f5f7f3;
+border:1px solid #e7ebe5;
+border-radius:7px}
+.price-row{
+display:flex;
+align-items:center;
+gap:9px;
+margin:12px 0}
+.price{
+font-weight:700;
+color:var(--green);
+font-size:19px}
+.old-price{
+font-size:12px;
+color:#9da59e;
+text-decoration:line-through}
+.discount{
+font-size:11px;
+color:#cf873e;
+font-weight:700}
+.product-actions{
+display:flex;
+gap:8px}
+.product-actions .btn{
+padding:10px 13px;
+font-size:12px;
+flex:1}
+.wish{
+position:absolute;
+top:13px;
+right:13px;
+border:0;
+background:#fff;
+border-radius:50%;
+width:36px;
+height:36px;
+font-size:19px;
+color:var(--green);
+box-shadow:0 3px 10px #0001}
 /* =====================================================
 CATEGORY CARD SECTION
 
@@ -524,25 +432,20 @@ link inside each plant-category card. These cards appear in the home
 page's curated collections and on the full categories page. Changes
 can affect category image height, card spacing and the visual emphasis
 of each collection link.
-===================================================== */
-.category-card img {
-  width:100%;
-  height:185px;
-  object-fit:cover
-}
-.category-card .product-body {
-  padding:18px
-}
-.category-card p {
-  font-size:13px;
-  color:var(--muted);
-  line-height:1.5
-}
-.category-card a {
-  font-size:13px;
-  color:var(--green2);
-  font-weight:700
-}
+===================================================== */ .category-card img{
+width:100%;
+height:185px;
+object-fit:cover}
+.category-card .product-body{
+padding:18px}
+.category-card p{
+font-size:13px;
+color:var(--muted);
+line-height:1.5}
+.category-card a{
+font-size:13px;
+color:var(--green2);
+font-weight:700}
 /* =====================================================
 FEATURE CARDS AND NEWSLETTER SECTION
 
@@ -550,54 +453,46 @@ This section controls the informational feature cards and icons, plus
 the home page newsletter panel, its form layout and decorative plant
 art. Changes can affect feature-card spacing, icon appearance, the
 newsletter panel's proportions and the visual balance of that section.
-===================================================== */
-.feature-card {
-  padding:25px;
-  background:white;
-  border:1px solid var(--line);
-  border-radius:20px
-}
-.feature-icon {
-  width:44px;
-  height:44px;
-  border-radius:13px;
-  background:#edf6ef;
-  color:var(--green2);
-  display:grid;
-  place-items:center;
-  font-size:20px;
-  margin-bottom:14px
-}
-.feature-card p {
-  font-size:13px;
-  line-height:1.65;
-  color:var(--muted);
-  margin:0
-}
-.newsletter {
-  background:#eee9d6;
-  border-radius:28px;
-  padding:55px;
-  display:grid;
-  grid-template-columns:1.4fr .6fr;
-  align-items:center;
-  gap:30px
-}
-.newsletter form {
-  display:flex;
-  gap:10px;
-  margin-top:22px
-}
-.newsletter input {
-  min-width:0;
-  max-width:360px;
-  flex:1
-}
-.plant-art {
-  font-size:100px;
-  text-align:center;
-  color:#74b796
-}
+===================================================== */ .feature-card{
+padding:25px;
+background:white;
+border:1px solid var(--line);
+border-radius:20px}
+.feature-icon{
+width:44px;
+height:44px;
+border-radius:13px;
+background:#edf6ef;
+color:var(--green2);
+display:grid;
+place-items:center;
+font-size:20px;
+margin-bottom:14px}
+.feature-card p{
+font-size:13px;
+line-height:1.65;
+color:var(--muted);
+margin:0}
+.newsletter{
+background:#eee9d6;
+border-radius:28px;
+padding:55px;
+display:grid;
+grid-template-columns:1.4fr .6fr;
+align-items:center;
+gap:30px}
+.newsletter form{
+display:flex;
+gap:10px;
+margin-top:22px}
+.newsletter input{
+min-width:0;
+max-width:360px;
+flex:1}
+.plant-art{
+font-size:100px;
+text-align:center;
+color:#74b796}
 /* =====================================================
 INNER-PAGE BANNER AND BREADCRUMBS SECTION
 
@@ -606,19 +501,15 @@ as Shop, Categories, Plant Care, Recommender, About and Contact. It
 also styles the page heading and breadcrumb trail. Changes can affect
 the banner background, vertical spacing, title size and navigation
 context at the top of these pages.
-===================================================== */
-.page-hero {
-  background:linear-gradient(120deg,#f1efdf,#e6efdf);
-  padding:58px 0
-}
-.page-hero h1 {
-  font-size:48px
-}
-.breadcrumbs {
-  font-size:12px;
-  color:#879087;
-  margin-bottom:15px
-}
+===================================================== */ .page-hero{
+background:linear-gradient(120deg,#f1efdf,#e6efdf);
+padding:58px 0}
+.page-hero h1{
+font-size:48px}
+.breadcrumbs{
+font-size:12px;
+color:#879087;
+margin-bottom:15px}
 /* =====================================================
 SHOP PAGE FILTERS, TOOLBAR AND EMPTY STATE SECTION
 
@@ -627,60 +518,50 @@ sticky filter panel, category and care checkboxes, result/sort toolbar
 and empty-results presentation. Changes can affect the filter column
 width, filter spacing, sorting control alignment and the appearance
 of the page when no products match.
-===================================================== */
-.shop-layout {
-  display:grid;
-  grid-template-columns:250px 1fr;
-  gap:30px;
-  padding:40px 0 80px
-}
-.filters {
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:18px;
-  padding:20px;
-  height:max-content;
-  position:sticky;
-  top:100px
-}
-.filters h3 {
-  font:700 13px "DM Sans";
-  letter-spacing:.1em
-}
-.filter-group {
-  padding:15px 0;
-  border-top:1px solid var(--line)
-}
-.filter-group label {
-  display:flex;
-  gap:8px;
-  align-items:center;
-  font-size:13px;
-  margin:11px 0;
-  color:#5b665e
-}
-.filter-group input[type=checkbox] {
-  accent-color:var(--green);
-  width:15px;
-  height:15px
-}
-.shop-toolbar {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  margin-bottom:18px;
-  gap:10px
-}
-.shop-toolbar select {
-  padding:10px
-}
-.empty-state {
-  text-align:center;
-  padding:55px 20px;
-  background:white;
-  border-radius:20px;
-  border:1px dashed #cbd7cc
-}
+===================================================== */ .shop-layout{
+display:grid;
+grid-template-columns:250px 1fr;
+gap:30px;
+padding:40px 0 80px}
+.filters{
+background:#fff;
+border:1px solid var(--line);
+border-radius:18px;
+padding:20px;
+height:max-content;
+position:sticky;
+top:100px}
+.filters h3{
+font:700 13px "DM Sans";
+letter-spacing:.1em}
+.filter-group{
+padding:15px 0;
+border-top:1px solid var(--line)}
+.filter-group label{
+display:flex;
+gap:8px;
+align-items:center;
+font-size:13px;
+margin:11px 0;
+color:#5b665e}
+.filter-group input[type=checkbox]{
+accent-color:var(--green);
+width:15px;
+height:15px}
+.shop-toolbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:18px;
+gap:10px}
+.shop-toolbar select{
+padding:10px}
+.empty-state{
+text-align:center;
+padding:55px 20px;
+background:white;
+border-radius:20px;
+border:1px dashed #cbd7cc}
 /* =====================================================
 CONTENT SPLITS, STORY IMAGES AND PLANT CARE GUIDES SECTION
 
@@ -689,64 +570,54 @@ images used on pages such as Plant Care and About. It also styles care
 guide cards, guide buttons and the numbered steps in the recommender.
 Changes can affect text/image balance, image cropping, guide-card
 appearance and the presentation of step-by-step information.
-===================================================== */
-.split {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:55px;
-  align-items:center
-}
-.story-image {
-  height:420px;
-  border-radius:25px;
-  overflow:hidden
-}
-.story-image img {
-  width:100%;
-  height:100%;
-  object-fit:cover
-}
-.guide-card {
-  padding:24px;
-  background:white;
-  border:1px solid var(--line);
-  border-radius:18px
-}
-.guide-card p {
-  font-size:13px;
-  color:var(--muted);
-  line-height:1.6
-}
-.guide-card button {
-  border:0;
-  background:none;
-  color:var(--green2);
-  font-weight:700;
-  padding:0
-}
-.step-list {
-  counter-reset:steps
-}
-.step {
-  padding:18px 0 18px 58px;
-  position:relative;
-  border-bottom:1px solid var(--line)
-}
-.step:before {
-  counter-increment:steps;
-  content:counter(steps);
-  position:absolute;
-  left:0;
-  top:14px;
-  background:var(--mint);
-  color:var(--green);
-  width:38px;
-  height:38px;
-  border-radius:50%;
-  display:grid;
-  place-items:center;
-  font-weight:700
-}
+===================================================== */ .split{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:55px;
+align-items:center}
+.story-image{
+height:420px;
+border-radius:25px;
+overflow:hidden}
+.story-image img{
+width:100%;
+height:100%;
+object-fit:cover}
+.guide-card{
+padding:24px;
+background:white;
+border:1px solid var(--line);
+border-radius:18px}
+.guide-card p{
+font-size:13px;
+color:var(--muted);
+line-height:1.6}
+.guide-card button{
+border:0;
+background:none;
+color:var(--green2);
+font-weight:700;
+padding:0}
+.step-list{
+counter-reset:steps}
+.step{
+padding:18px 0 18px 58px;
+position:relative;
+border-bottom:1px solid var(--line)}
+.step:before{
+counter-increment:steps;
+content:counter(steps);
+position:absolute;
+left:0;
+top:14px;
+background:var(--mint);
+color:var(--green);
+width:38px;
+height:38px;
+border-radius:50%;
+display:grid;
+place-items:center;
+font-weight:700}
 /* =====================================================
 FORMS, RECOMMENDER RESULTS AND CONTACT/ACCOUNT PANELS SECTION
 
@@ -755,47 +626,38 @@ fields, labels, text areas and result boxes. It is used by forms such
 as the plant recommender, contact form and account demo. Changes can
 affect form layout, field spacing, panel appearance and how result
 messages are displayed after an interaction.
-===================================================== */
-.form-card {
-  background:white;
-  border:1px solid var(--line);
-  border-radius:22px;
-  padding:28px;
-  box-shadow:var(--shadow)
-}
-.form-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:15px
-}
-.field {
-  display:flex;
-  flex-direction:column;
-  gap:7px;
-  margin-bottom:14px;
-  font-size:13px;
-  font-weight:600
-}
-.field.full {
-  grid-column:1/-1
-}
-.field textarea {
-  min-height:120px;
-  resize:vertical
-}
-.result-box {
-  padding:20px;
-  background:#eef6ef;
-  border-radius:16px;
-  margin-top:20px;
-  display:none
-}
-.result-box.show {
-  display:block
-}
-.result-box h3 {
-  margin-top:0
-}
+===================================================== */ .form-card{
+background:white;
+border:1px solid var(--line);
+border-radius:22px;
+padding:28px;
+box-shadow:var(--shadow)}
+.form-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px}
+.field{
+display:flex;
+flex-direction:column;
+gap:7px;
+margin-bottom:14px;
+font-size:13px;
+font-weight:600}
+.field.full{
+grid-column:1/-1}
+.field textarea{
+min-height:120px;
+resize:vertical}
+.result-box{
+padding:20px;
+background:#eef6ef;
+border-radius:16px;
+margin-top:20px;
+display:none}
+.result-box.show{
+display:block}
+.result-box h3{
+margin-top:0}
 /* =====================================================
 SHOPPING CART AND QUANTITY CONTROLS SECTION
 
@@ -803,33 +665,28 @@ This section controls each item row in the cart, including product
 thumbnails, item information, quantity controls and their buttons.
 Changes can affect cart-row alignment, thumbnail dimensions, spacing
 and the layout of quantity adjustment controls.
-===================================================== */
-.cart-row {
-  display:grid;
-  grid-template-columns:90px 1fr auto;
-  gap:18px;
-  align-items:center;
-  padding:17px 0;
-  border-bottom:1px solid var(--line)
-}
-.cart-row img {
-  width:90px;
-  height:85px;
-  object-fit:cover;
-  border-radius:12px
-}
-.qty {
-  display:flex;
-  align-items:center;
-  gap:10px
-}
-.qty button {
-  width:28px;
-  height:28px;
-  border-radius:50%;
-  border:1px solid var(--line);
-  background:white
-}
+===================================================== */ .cart-row{
+display:grid;
+grid-template-columns:90px 1fr auto;
+gap:18px;
+align-items:center;
+padding:17px 0;
+border-bottom:1px solid var(--line)}
+.cart-row img{
+width:90px;
+height:85px;
+object-fit:cover;
+border-radius:12px}
+.qty{
+display:flex;
+align-items:center;
+gap:10px}
+.qty button{
+width:28px;
+height:28px;
+border-radius:50%;
+border:1px solid var(--line);
+background:white}
 /* =====================================================
 FOOTER SECTION
 
@@ -838,76 +695,63 @@ layout, light logo treatment, description text, section headings,
 footer links, newsletter subscription form and bottom legal row.
 Changes can affect footer colour, column widths, link spacing, form
 appearance and how the footer adapts to available width.
-===================================================== */
-.footer {
-  background:#103326;
-  color:#d6e2d9;
-  padding:55px 0 20px
-}
-.footer-main {
-  width:min(1160px,90%);
-  margin:auto;
-  display:grid;
-  grid-template-columns:1.5fr 1fr 1fr 1.3fr;
-  gap:35px
-}
-.brand-light {
-  color:#fff
-}
-.brand-light .brand-mark {
-  background:#285b45
-}
-.footer p {
-  font-size:13px;
-  color:#aabbb0;
-  line-height:1.7;
-  max-width:280px
-}
-.footer .tagline {
-  font:italic 600 16px "Playfair Display";
-  color:#9ed1b2;
-  margin:22px 0 8px
-}
-.footer h4 {
-  font-size:11px;
-  letter-spacing:.13em;
-  color:#fff
-}
-.footer-main>div>a:not(.brand) {
-  display:block;
-  font-size:13px;
-  color:#b7c7bd;
-  margin:13px 0
-}
-.footer-form {
-  display:flex;
-  border-bottom:1px solid #759181;
-  max-width:280px
-}
-.footer-form input {
-  background:transparent;
-  border:0;
-  color:white;
-  padding:10px 0;
-  min-width:0;
-  width:100%
-}
-.footer-form button {
-  background:none;
-  border:0;
-  color:white;
-  font-size:22px
-}
-.footer-bottom {
-  width:min(1160px,90%);
-  margin:35px auto 0;
-  border-top:1px solid #345747;
-  padding-top:18px;
-  display:flex;
-  justify-content:space-between;
-  color:#9eb2a5;
-  font-size:11px
-}
+===================================================== */ .footer{
+background:#103326;
+color:#d6e2d9;
+padding:55px 0 20px}
+.footer-main{
+width:min(1160px,90%);
+margin:auto;
+display:grid;
+grid-template-columns:1.5fr 1fr 1fr 1.3fr;
+gap:35px}
+.brand-light{
+color:#fff}
+.brand-light .brand-mark{
+background:#285b45}
+.footer p{
+font-size:13px;
+color:#aabbb0;
+line-height:1.7;
+max-width:280px}
+.footer .tagline{
+font:italic 600 16px "Playfair Display";
+color:#9ed1b2;
+margin:22px 0 8px}
+.footer h4{
+font-size:11px;
+letter-spacing:.13em;
+color:#fff}
+.footer-main>div>a:not(.brand){
+display:block;
+font-size:13px;
+color:#b7c7bd;
+margin:13px 0}
+.footer-form{
+display:flex;
+border-bottom:1px solid #759181;
+max-width:280px}
+.footer-form input{
+background:transparent;
+border:0;
+color:white;
+padding:10px 0;
+min-width:0;
+width:100%}
+.footer-form button{
+background:none;
+border:0;
+color:white;
+font-size:22px}
+.footer-bottom{
+width:min(1160px,90%);
+margin:35px auto 0;
+border-top:1px solid #345747;
+padding-top:18px;
+display:flex;
+justify-content:space-between;
+color:#9eb2a5;
+font-size:11px}
 /* =====================================================
 STATUS TOAST AND PRODUCT BADGE SECTION
 
@@ -915,37 +759,33 @@ This section controls temporary feedback messages shown near the
 bottom of the screen and the small label positioned over product
 images. Changes can affect toast position, visibility transition,
 colour and shape, as well as the badge's placement and appearance.
-===================================================== */
-.toast {
-  position:fixed;
-  bottom:24px;
-  left:50%;
-  transform:translate(-50%,20px);
-  background:var(--green);
-  color:white;
-  padding:13px 20px;
-  border-radius:30px;
-  opacity:0;
-  pointer-events:none;
-  transition:.25s;
-  z-index:50;
-  font-size:13px
-}
-.toast.show {
-  opacity:1;
-  transform:translate(-50%,0)
-}
-.badge {
-  position:absolute;
-  left:12px;
-  top:12px;
-  background:var(--green);
-  color:white;
-  padding:6px 9px;
-  border-radius:20px;
-  font-size:9px;
-  font-weight:700
-}
+===================================================== */ .toast{
+position:fixed;
+bottom:24px;
+left:50%;
+transform:translate(-50%,20px);
+background:var(--green);
+color:white;
+padding:13px 20px;
+border-radius:30px;
+opacity:0;
+pointer-events:none;
+transition:.25s;
+z-index:50;
+font-size:13px}
+.toast.show{
+opacity:1;
+transform:translate(-50%,0)}
+.badge{
+position:absolute;
+left:12px;
+top:12px;
+background:var(--green);
+color:white;
+padding:6px 9px;
+border-radius:20px;
+font-size:9px;
+font-weight:700}
 /* =====================================================
 ABOUT PAGE STATISTICS AND FORM NOTE SECTION
 
@@ -954,48 +794,38 @@ page, including the large values and their labels. It also styles the
 small privacy/demo notes shown beneath forms. Changes can affect the
 statistics' spacing and emphasis or the readability of explanatory
 notes across the website.
-===================================================== */
-.stat-row {
-  display:flex;
-  gap:45px;
-  margin-top:25px
-}
-.stat strong {
-  font:700 30px "Playfair Display";
-  color:var(--green);
-  display:block
-}
-.stat span {
-  font-size:12px;
-  color:var(--muted)
-}
-.privacy-note {
-  font-size:12px;
-  color:var(--muted);
-  margin-top:12px
-}
+===================================================== */ .stat-row{
+display:flex;
+gap:45px;
+margin-top:25px}
+.stat strong{
+font:700 30px "Playfair Display";
+color:var(--green);
+display:block}
+.stat span{
+font-size:12px;
+color:var(--muted)}
+.privacy-note{
+font-size:12px;
+color:var(--muted);
+margin-top:12px}
 /* =====================================================
 RESPONSIVE DESIGN — TABLET AND MEDIUM SCREENS
 
 This breakpoint adjusts the header spacing and navigation, brand width
 and content-grid columns on screens up to 1100px wide. Changes here
 affect how the layout compresses for tablets and smaller laptop screens.
-===================================================== */
-@media(max-width:1100px) {
-  .site-header {
-    padding:0 4%;
-    gap:12px
-  }
-  .site-header nav {
-    gap:12px;
-    font-size:12px
-  }
-  .brand {
-    min-width:180px
-  }
-  .grid {
-    grid-template-columns:repeat(2,1fr)
-  }
+===================================================== */ @media(max-width:1100px){
+.site-header{
+padding:0 4%;
+gap:12px}
+.site-header nav{
+gap:12px;
+font-size:12px}
+.brand{
+min-width:180px}
+.grid{
+grid-template-columns:repeat(2,1fr)}
 }
 /* =====================================================
 RESPONSIVE DESIGN — MOBILE SCREENS
@@ -1005,126 +835,90 @@ It changes the header into a menu-toggle layout, stacks major content
 columns, adjusts hero and product image sizes, reorganises the shop
 filters, footer, forms and cart, and reduces section spacing. Changes
 here affect the usability and layout on phones and narrow screens.
-===================================================== */
-@media(max-width:760px) {
-  .announcement {
-    font-size:10px
-  }
-  .site-header {
-    height:70px
-  }
-  .menu-toggle {
-    display:block;
-    order:3
-  }
-  .site-header nav {
-    display:none;
-    position:absolute;
-    top:70px;
-    left:0;
-    right:0;
-    background:white;
-    padding:18px 5%;
-    box-shadow:var(--shadow);
-    flex-direction:column;
-    align-items:stretch
-  }
-  .site-header nav.open {
-    display:flex
-  }
-  .site-header nav a {
-    padding:9px
-  }
-  .header-actions {
-    margin-left:auto
-  }
-  .brand {
-    min-width:0
-  }
-  .brand b {
-    font-size:19px
-  }
-  .brand small {
-    font-size:8px
-  }
-  .hero-grid,.split,.newsletter {
-    grid-template-columns:1fr
-  }
-  .hero {
-    padding:45px 0
-  }
-  .hero-image {
-    height:330px
-  }
-  .floating-note {
-    right:8px
-  }
-  .trust-row {
-    gap:12px
-  }
-  .section {
-    padding:52px 0
-  }
-  .grid,.grid-3,.grid-2 {
-    grid-template-columns:1fr 1fr;
-    gap:12px
-  }
-  .product-img {
-    height:175px
-  }
-  .product-body {
-    padding:12px
-  }
-  .product-body h3 {
-    font-size:16px
-  }
-  .product-actions {
-    flex-direction:column
-  }
-  .shop-layout {
-    grid-template-columns:1fr
-  }
-  .filters {
-    position:static
-  }
-  .shop-toolbar {
-    flex-wrap:wrap
-  }
-  .newsletter {
-    padding:30px
-  }
-  .plant-art {
-    display:none
-  }
-  .footer-main {
-    grid-template-columns:1fr 1fr
-  }
-  .footer-bottom {
-    gap:10px;
-    flex-direction:column
-  }
-  .page-hero h1 {
-    font-size:38px
-  }
-  .form-grid {
-    grid-template-columns:1fr
-  }
-  .field.full {
-    grid-column:auto
-  }
-  .cart-row {
-    grid-template-columns:65px 1fr
-  }
-  .cart-row>strong {
-    grid-column:2
-  }
-  .cart-row img {
-    width:65px;
-    height:65px
-  }
-  .stat-row {
-    gap:20px
-  }
+===================================================== */ @media(max-width:760px){
+.announcement{
+font-size:10px}
+.site-header{
+height:70px}
+.menu-toggle{
+display:block;
+order:3}
+.site-header nav{
+display:none;
+position:absolute;
+top:70px;
+left:0;
+right:0;
+background:white;
+padding:18px 5%;
+box-shadow:var(--shadow);
+flex-direction:column;
+align-items:stretch}
+.site-header nav.open{
+display:flex}
+.site-header nav a{
+padding:9px}
+.header-actions{
+margin-left:auto}
+.brand{
+min-width:0}
+.brand b{
+font-size:19px}
+.brand small{
+font-size:8px}
+.hero-grid,.split,.newsletter{
+grid-template-columns:1fr}
+.hero{
+padding:45px 0}
+.hero-image{
+height:330px}
+.floating-note{
+right:8px}
+.trust-row{
+gap:12px}
+.section{
+padding:52px 0}
+.grid,.grid-3,.grid-2{
+grid-template-columns:1fr 1fr;
+gap:12px}
+.product-img{
+height:175px}
+.product-body{
+padding:12px}
+.product-body h3{
+font-size:16px}
+.product-actions{
+flex-direction:column}
+.shop-layout{
+grid-template-columns:1fr}
+.filters{
+position:static}
+.shop-toolbar{
+flex-wrap:wrap}
+.newsletter{
+padding:30px}
+.plant-art{
+display:none}
+.footer-main{
+grid-template-columns:1fr 1fr}
+.footer-bottom{
+gap:10px;
+flex-direction:column}
+.page-hero h1{
+font-size:38px}
+.form-grid{
+grid-template-columns:1fr}
+.field.full{
+grid-column:auto}
+.cart-row{
+grid-template-columns:65px 1fr}
+.cart-row>strong{
+grid-column:2}
+.cart-row img{
+width:65px;
+height:65px}
+.stat-row{
+gap:20px}
 }
 /* =====================================================
 RESPONSIVE DESIGN — VERY SMALL MOBILE SCREENS
@@ -1133,25 +927,18 @@ This breakpoint applies final compact-screen adjustments up to 430px,
 including single-column content grids, product image height, hero
 headline size, header action spacing and brand-mark dimensions.
 Changes here affect the layout on smaller phones.
-===================================================== */
-@media(max-width:430px) {
-  .grid,.grid-3,.grid-2 {
-    grid-template-columns:1fr
-  }
-  .product-img {
-    height:240px
-  }
-  .hero h1 {
-    font-size:43px
-  }
-  .header-actions {
-    gap:6px
-  }
-  .icon-btn {
-    font-size:18px
-  }
-  .brand-mark {
-    width:36px;
-    height:36px
-  }
+===================================================== */ @media(max-width:430px){
+.grid,.grid-3,.grid-2{
+grid-template-columns:1fr}
+.product-img{
+height:240px}
+.hero h1{
+font-size:43px}
+.header-actions{
+gap:6px}
+.icon-btn{
+font-size:18px}
+.brand-mark{
+width:36px;
+height:36px}
 }
