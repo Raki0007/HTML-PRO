@@ -4,6 +4,14 @@
 */
 
 /* Verdant — styles are kept separate from HTML and JavaScript */
+/* =====================================================
+GLOBAL FOUNDATION AND BASE STYLES
+
+This section controls the website-wide colour variables, box sizing,
+page background, default typography, links and basic form/button behaviour.
+Changing these values can affect the overall colour theme, spacing,
+font appearance and default behaviour across the entire website.
+===================================================== */
 :root {
   --green:#173f31;
   --green2:#286b50;
@@ -39,6 +47,14 @@ button,input,select,textarea {
 button {
   cursor:pointer
 }
+/* =====================================================
+ANNOUNCEMENT BAR SECTION
+
+This section controls the narrow message strip displayed above the
+main header, including its background, text alignment, font size and
+the spacing and colour of the separator. Changes affect the visibility
+and appearance of the promotional message at the top of every page.
+===================================================== */
 .announcement {
   height:34px;
   background:var(--green);
@@ -52,6 +68,15 @@ button {
   padding:0 18px;
   color:#91c4a6
 }
+/* =====================================================
+HEADER, BRAND AND NAVIGATION SECTION
+
+This section controls the sticky website header, Verdant logo and brand
+text, navigation links, active-link styling, search/wishlist/cart icons,
+item-count badges and the mobile menu toggle. Changes can alter the
+header height, alignment, navigation spacing, brand appearance and
+how users access the site's main pages and shopping actions.
+===================================================== */
 .site-header {
   height:82px;
   display:flex;
@@ -144,6 +169,14 @@ button {
   font-size:23px;
   color:var(--green)
 }
+/* =====================================================
+GLOBAL SEARCH STRIP SECTION
+
+This section controls the expandable search bar below the header,
+including the search input, button-row layout and the shared hidden
+utility class. Changes can affect the search strip's spacing, width
+and how hidden interface elements are displayed.
+===================================================== */
 .search-strip {
   display:flex;
   gap:10px;
@@ -156,6 +189,15 @@ button {
 .hidden {
   display:none!important
 }
+/* =====================================================
+FORM CONTROLS AND BUTTON STYLES SECTION
+
+This section controls the shared appearance of inputs, select menus,
+text areas and reusable buttons throughout the website. It includes
+focus feedback, button shapes, hover movement and dark, gold, outline
+and white button variants. Changes can affect form usability, control
+sizes, button colours, borders and interaction feedback site-wide.
+===================================================== */
 input,select,textarea {
   border:1px solid #dce2dc;
   border-radius:12px;
@@ -200,6 +242,16 @@ input:focus,select:focus,textarea:focus {
   color:var(--green);
   border:1px solid var(--line)
 }
+/* =====================================================
+SHARED PAGE LAYOUT AND TYPOGRAPHY SECTION
+
+This section controls reusable page containers, minimum page height,
+eyebrow labels, content-section spacing, cream section backgrounds,
+headings, lead paragraphs and muted supporting text. These styles are
+used across the home page and the site's other routed pages. Changes
+can affect content width, vertical spacing, text hierarchy and the
+overall reading experience throughout the website.
+===================================================== */
 .page {
   min-height:55vh
 }
@@ -252,6 +304,15 @@ h3 {
   color:var(--muted);
   line-height:1.7
 }
+/* =====================================================
+HOME PAGE HERO SECTION
+
+This section controls the main welcome banner on the home page,
+including its background, two-column layout, large headline, hero
+image, floating care reminder, call-to-action buttons and trust points.
+Changes can affect the first impression, image size and crop, column
+balance, headline emphasis and the prominence of the main actions.
+===================================================== */
 .hero {
   background:radial-gradient(circle at 80% 20%,#e2f0e4,transparent 32%),linear-gradient(115deg,#faf9f5,#f1f4e9);
   padding:68px 0 78px
@@ -313,6 +374,15 @@ h3 {
   color:var(--green2);
   margin-right:7px
 }
+/* =====================================================
+HOME PAGE SECTION HEADINGS AND CONTENT GRIDS
+
+This section controls the heading rows used above content sections
+and the reusable one-, two- and three-column grid layouts. These grids
+organise product cards, category cards, feature cards and other content.
+Changes can affect column count, alignment, gaps and the way content
+is arranged across the page.
+===================================================== */
 .section-head {
   display:flex;
   justify-content:space-between;
@@ -335,6 +405,16 @@ h3 {
 .grid-2 {
   grid-template-columns:repeat(2,1fr)
 }
+/* =====================================================
+PRODUCT CARD AND SHOP ITEM SECTION
+
+This section controls the appearance of plant product cards, including
+card borders and hover effects, product photos, names, Latin names,
+ratings, descriptions, care-detail chips, prices, discounts, action
+buttons and wishlist hearts. Changes can affect product-card height,
+image presentation, information hierarchy, pricing emphasis and the
+appearance of shopping controls wherever product cards are shown.
+===================================================== */
 .card {
   background:#fff;
   border:1px solid var(--line);
@@ -436,6 +516,15 @@ h3 {
   color:var(--green);
   box-shadow:0 3px 10px #0001
 }
+/* =====================================================
+CATEGORY CARD SECTION
+
+This section controls the image, text area, description and collection
+link inside each plant-category card. These cards appear in the home
+page's curated collections and on the full categories page. Changes
+can affect category image height, card spacing and the visual emphasis
+of each collection link.
+===================================================== */
 .category-card img {
   width:100%;
   height:185px;
@@ -454,6 +543,14 @@ h3 {
   color:var(--green2);
   font-weight:700
 }
+/* =====================================================
+FEATURE CARDS AND NEWSLETTER SECTION
+
+This section controls the informational feature cards and icons, plus
+the home page newsletter panel, its form layout and decorative plant
+art. Changes can affect feature-card spacing, icon appearance, the
+newsletter panel's proportions and the visual balance of that section.
+===================================================== */
 .feature-card {
   padding:25px;
   background:white;
@@ -501,6 +598,15 @@ h3 {
   text-align:center;
   color:#74b796
 }
+/* =====================================================
+INNER-PAGE BANNER AND BREADCRUMBS SECTION
+
+This section controls the title banner shown at the top of pages such
+as Shop, Categories, Plant Care, Recommender, About and Contact. It
+also styles the page heading and breadcrumb trail. Changes can affect
+the banner background, vertical spacing, title size and navigation
+context at the top of these pages.
+===================================================== */
 .page-hero {
   background:linear-gradient(120deg,#f1efdf,#e6efdf);
   padding:58px 0
@@ -513,6 +619,15 @@ h3 {
   color:#879087;
   margin-bottom:15px
 }
+/* =====================================================
+SHOP PAGE FILTERS, TOOLBAR AND EMPTY STATE SECTION
+
+This section controls the shop page's product-and-filter layout,
+sticky filter panel, category and care checkboxes, result/sort toolbar
+and empty-results presentation. Changes can affect the filter column
+width, filter spacing, sorting control alignment and the appearance
+of the page when no products match.
+===================================================== */
 .shop-layout {
   display:grid;
   grid-template-columns:250px 1fr;
@@ -566,6 +681,15 @@ h3 {
   border-radius:20px;
   border:1px dashed #cbd7cc
 }
+/* =====================================================
+CONTENT SPLITS, STORY IMAGES AND PLANT CARE GUIDES SECTION
+
+This section controls reusable two-column content layouts and story
+images used on pages such as Plant Care and About. It also styles care
+guide cards, guide buttons and the numbered steps in the recommender.
+Changes can affect text/image balance, image cropping, guide-card
+appearance and the presentation of step-by-step information.
+===================================================== */
 .split {
   display:grid;
   grid-template-columns:1fr 1fr;
@@ -623,6 +747,15 @@ h3 {
   place-items:center;
   font-weight:700
 }
+/* =====================================================
+FORMS, RECOMMENDER RESULTS AND CONTACT/ACCOUNT PANELS SECTION
+
+This section controls the shared form-card panels, multi-column form
+fields, labels, text areas and result boxes. It is used by forms such
+as the plant recommender, contact form and account demo. Changes can
+affect form layout, field spacing, panel appearance and how result
+messages are displayed after an interaction.
+===================================================== */
 .form-card {
   background:white;
   border:1px solid var(--line);
@@ -663,6 +796,14 @@ h3 {
 .result-box h3 {
   margin-top:0
 }
+/* =====================================================
+SHOPPING CART AND QUANTITY CONTROLS SECTION
+
+This section controls each item row in the cart, including product
+thumbnails, item information, quantity controls and their buttons.
+Changes can affect cart-row alignment, thumbnail dimensions, spacing
+and the layout of quantity adjustment controls.
+===================================================== */
 .cart-row {
   display:grid;
   grid-template-columns:90px 1fr auto;
@@ -689,6 +830,15 @@ h3 {
   border:1px solid var(--line);
   background:white
 }
+/* =====================================================
+FOOTER SECTION
+
+This section controls the full-width footer, its four-column content
+layout, light logo treatment, description text, section headings,
+footer links, newsletter subscription form and bottom legal row.
+Changes can affect footer colour, column widths, link spacing, form
+appearance and how the footer adapts to available width.
+===================================================== */
 .footer {
   background:#103326;
   color:#d6e2d9;
@@ -758,6 +908,14 @@ h3 {
   color:#9eb2a5;
   font-size:11px
 }
+/* =====================================================
+STATUS TOAST AND PRODUCT BADGE SECTION
+
+This section controls temporary feedback messages shown near the
+bottom of the screen and the small label positioned over product
+images. Changes can affect toast position, visibility transition,
+colour and shape, as well as the badge's placement and appearance.
+===================================================== */
 .toast {
   position:fixed;
   bottom:24px;
@@ -788,6 +946,15 @@ h3 {
   font-size:9px;
   font-weight:700
 }
+/* =====================================================
+ABOUT PAGE STATISTICS AND FORM NOTE SECTION
+
+This section controls the row of summary statistics used on the About
+page, including the large values and their labels. It also styles the
+small privacy/demo notes shown beneath forms. Changes can affect the
+statistics' spacing and emphasis or the readability of explanatory
+notes across the website.
+===================================================== */
 .stat-row {
   display:flex;
   gap:45px;
@@ -807,6 +974,13 @@ h3 {
   color:var(--muted);
   margin-top:12px
 }
+/* =====================================================
+RESPONSIVE DESIGN — TABLET AND MEDIUM SCREENS
+
+This breakpoint adjusts the header spacing and navigation, brand width
+and content-grid columns on screens up to 1100px wide. Changes here
+affect how the layout compresses for tablets and smaller laptop screens.
+===================================================== */
 @media(max-width:1100px) {
   .site-header {
     padding:0 4%;
@@ -823,6 +997,15 @@ h3 {
     grid-template-columns:repeat(2,1fr)
   }
 }
+/* =====================================================
+RESPONSIVE DESIGN — MOBILE SCREENS
+
+This breakpoint adapts the website for screens up to 760px wide.
+It changes the header into a menu-toggle layout, stacks major content
+columns, adjusts hero and product image sizes, reorganises the shop
+filters, footer, forms and cart, and reduces section spacing. Changes
+here affect the usability and layout on phones and narrow screens.
+===================================================== */
 @media(max-width:760px) {
   .announcement {
     font-size:10px
@@ -943,6 +1126,14 @@ h3 {
     gap:20px
   }
 }
+/* =====================================================
+RESPONSIVE DESIGN — VERY SMALL MOBILE SCREENS
+
+This breakpoint applies final compact-screen adjustments up to 430px,
+including single-column content grids, product image height, hero
+headline size, header action spacing and brand-mark dimensions.
+Changes here affect the layout on smaller phones.
+===================================================== */
 @media(max-width:430px) {
   .grid,.grid-3,.grid-2 {
     grid-template-columns:1fr
